@@ -1,0 +1,9 @@
+PORTFÓLIO CRIATIVO — DAIANE MENDONÇA
+
+PREVIEW: Extraia todo o ZIP para uma pasta. Abra index.html no Chrome, Edge ou Firefox. Use PT, ES ou EN no cabeçalho para alternar entre as três versões. Todos os textos do site foram localizados; as artes e os vídeos continuam no idioma original. Mantenha a pasta assets ao lado do HTML; os vídeos são locais e não precisam de internet para o preview. Os links de contato precisam de internet para abrir os respectivos serviços.
+
+PUBLICAÇÃO: Crie um novo repositório no GitHub (por exemplo, portfolio-criativo), separado do portfólio estratégico. Envie o CONTEÚDO desta pasta: index.html, espanol.html, english.html, style.css, script.js e assets, mantendo a estrutura. Em Settings > Pages, selecione Deploy from a branch, main, /(root) e Save. A URL será exibida pelo GitHub. O site não está publicado neste momento.
+
+MATERIAL: 12 MP4 verticais com capas extraídas dos próprios vídeos; 6 artes estáticas e 1 foto. Os vídeos 01 e 03 foram comprimidos. Os demais foram reempacotados para reprodução web, sem recodificação. Os arquivos originais da conversa não foram modificados.
+
+ANTES DE PUBLICAR: Confirme se pode divulgar todos os materiais, músicas e imagens de terceiros, e se os créditos e a descrição da sua contribuição estão adequados. Confira também os contatos reutilizados do portfólio anterior. Os vídeos estão rotulados por categoria e número, sem atribuição de autoria individual não confirmada. Os contatos são editáveis em index.html.
